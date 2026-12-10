@@ -38,6 +38,9 @@ enum RevisUpdates {
             // someone who turned the check off does not find it back on after updating.
             // `AppSettings` still owns the toggle; the checker reads the same key live.
             automaticChecksKey: AppSettings.checkForUpdatesKey,
-            lastCheckKey: AppSettings.lastUpdateCheckKey)
+            lastCheckKey: AppSettings.lastUpdateCheckKey,
+            // The check's User-Agent names the app's version, build and macOS, and which
+            // periods (day, week, month) this is the copy's first check of. No identifier.
+            userAgent: .app(firstCheckMarks: true))
     }
 }

@@ -46,7 +46,7 @@ packages:
   # same code; it is one package now, and a fix to it ships by bumping this version.
   UpdateKit:
     url: https://github.com/rsalesas/UpdateKit.git
-    from: "0.1.0"
+    from: "0.7.0"
 targets:
   Revis:
     type: application
